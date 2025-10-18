@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Order Extractor</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Auto Order Bot</h1>
+
+      <div class="tabs">
+        <button id="tabAnalyze" class="tab active">Analyze</button>
+        <button id="tabLast" class="tab">Last Result</button>
+      </div>
+
+      <div id="analyzeTab" class="tab-content">
+        <textarea id="inputText" placeholder="Paste customer message here..."></textarea>
+        <button id="analyzeBtn">Analyze with Gemini</button>
+        <button id="copyBtn" class="copy-btn" style="display:none;">Copy for Python Bot</button>
+        <div id="output" class="output"></div>
+      </div>
+
+      <div id="lastTab" class="tab-content hidden">
+        <div id="lastOutput" class="output">No previous analysis yet.</div>
+      </div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
